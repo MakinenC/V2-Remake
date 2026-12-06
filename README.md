@@ -1,6 +1,6 @@
 # V2-Remake
-Open-source fly-by-wire flight control for legal amateur model rockets.
-STM32H7 main MCU and FPGA co-processor, C/C++ flight software, Python tooling, hardware ignition interlock, deterministic servo PWM, and telemetry bridging. 
+For legal amateur model rockets.
+STM32F4 main MCU and FPGA co-processor. C/C++ flight software, Python and Verilog tooling.
 Fits 46/49 mm airframes and C/D+ solid motors.
 ## System framework
 ![Flight Control System Framework](./docs/assets/Diagram-of-RCS.drawio.png)
