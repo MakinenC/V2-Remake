@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<openrocket version="1.8" creator="OpenRocket 22.02">
+  <rocket>
+    <name>PVC50 F37W v5</name>
+    <axialoffset method="absolute">0.0</axialoffset>
+    <position type="absolute">0.0</position>
+    <referencetype>maximum</referencetype>
+    <subcomponents>
+      <stage>
+        <name>Sustainer</name>
+        <subcomponents>
+          <nosecone>
+            <name>Nose Ogive 50 PLA</name>
+            <finish>normal</finish>
+            <material type="bulk" density="1240.0">PLA</material>
+            <length>0.100</length>
+            <thickness>0.0008</thickness>
+            <shape>ogive</shape>
+            <shapeparameter>1.0</shapeparameter>
+            <aftradius>0.025</aftradius>
+            <aftshoulderradius>0.0226</aftshoulderradius>
+            <aftshoulderlength>0.025</aftshoulderlength>
+            <aftshoulderthickness>0.0015</aftshoulderthickness>
+            <aftshouldercapped>false</aftshouldercapped>
+            <isflipped>false</isflipped>
+          </nosecone>
+          <bodytube>
+            <name>PVC 50x2.4</name>
+            <finish>normal</finish>
+            <material type="bulk" density="1400.0">PVC</material>
+            <length>0.480</length>
+            <thickness>0.0024</thickness>
+            <radius>0.025</radius>
+            <subcomponents>
+              <masscomponent>
+                <name>Avionics</name>
+                <axialoffset method="absolute">0.100</axialoffset>
+                <position type="absolute">0.100</position>
+                <material type="bulk" density="1240.0">PLA</material>
+                <length>0.060</length>
+                <radius>0.0226</radius>
+                <mass>0.030</mass>
+              </masscomponent>
+              <masscomponent>
+                <name>Recovery</name>
+                <axialoffset method="absolute">0.220</axialoffset>
+                <position type="absolute">0.220</position>
+                <material type="bulk" density="1240.0">PLA</material>
+                <length>0.100</length>
+                <radius>0.0220</radius>
+                <mass>0.024</mass>
+              </masscomponent>
+              <innertube>
+                <name>Motor Mount 29</name>
+                <axialoffset method="absolute">0.370</axialoffset>
+                <position type="absolute">0.370</position>
+                <material type="bulk" density="680.0">Cardboard</material>
+                <length>0.110</length>
+                <outerradius>0.0145</outerradius>
+                <thickness>0.0010</thickness>
+                <subcomponents>
+                  <engineblock>
+                    <name>Engine Block</name>
+                    <axialoffset method="absolute">0.0</axialoffset>
+                    <position type="absolute">0.0</position>
+                    <material type="bulk" density="680.0">Cardboard</material>
+                    <length>0.006</length>
+                    <outerradius>0.0135</outerradius>
+                    <innerradius>0.0</innerradius>
+                    <thickness>0.0015</thickness>
+                  </engineblock>
+                </subcomponents>
+              </innertube>
+              <innertube>
+                <name>Ring Aft</name>
+                <axialoffset method="absolute">0.472</axialoffset>
+                <position type="absolute">0.472</position>
+                <material type="bulk" density="1240.0">PLA</material>
+                <length>0.006</length>
+                <outerradius>0.0226</outerradius>
+                <thickness>0.0081</thickness>
+              </innertube>
+              <innertube>
+                <name>Ring Fwd</name>
+                <axialoffset method="absolute">0.372</axialoffset>
+                <position type="absolute">0.372</position>
+                <material type="bulk" density="1240.0">PLA</material>
+                <length>0.006</length>
+                <outerradius>0.0226</outerradius>
+                <thickness>0.0081</thickness>
+              </innertube>
+              <masscomponent>
+                <name>Motor F37W mock</name>
+                <axialoffset method="absolute">0.379</axialoffset>
+                <position type="absolute">0.379</position>
+                <material type="bulk" density="1240.0">PLA</material>
+                <length>0.099</length>
+                <radius>0.0145</radius>
+                <mass>0.065</mass>
+              </masscomponent>
+              <trapezoidfinset>
+                <name>Fins 3x</name>
+                <instancecount>3</instancecount>
+                <fincount>3</fincount>
+                <radiusoffset method="surface">0.0</radiusoffset>
+                <angleoffset method="relative">0.0</angleoffset>
+                <rotation>0.0</rotation>
+                <axialoffset method="absolute">0.370</axialoffset>
+                <position type="absolute">0.370</position>
+                <finish>normal</finish>
+                <material type="bulk" density="1240.0">PLA</material>
+                <thickness>0.002</thickness>
+                <crosssection>square</crosssection>
+                <cant>0.0</cant>
+                <filletradius>0.0</filletradius>
+                <filletmaterial type="bulk" density="1240.0">PLA</filletmaterial>
+                <rootchord>0.110</rootchord>
+                <tipchord>0.060</tipchord>
+                <sweeplength>0.056</sweeplength>
+                <height>0.080</height>
+              </trapezoidfinset>
+            </subcomponents>
+          </bodytube>
+        </subcomponents>
+      </stage>
+    </subcomponents>
+  </rocket>
+</openrocket>
