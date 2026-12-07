@@ -3,4 +3,4 @@ For legal amateur model rockets.
 STM32F4 main MCU and FPGA co-processor. C/C++ flight software, Python and Verilog tooling.
 Fits 46mm or larger airframes and D+ solid motors.
 ## System framework
-![Flight Control System Framework](./docs/assets/Diagram-of-RCS.drawio.png)
+![Flight Control System Framework](docs/assets/Diagram of RCS.drawio.png)
